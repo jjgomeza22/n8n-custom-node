@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-verifyemail",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node to verify email addresses using and API",
 	"license": "MIT",
 	"homepage": "",
@@ -46,6 +46,6 @@
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*",
-		 "sqlite3": "^5.1.7"
+		"sqlite3": "^5.1.7"
 	}
 }
