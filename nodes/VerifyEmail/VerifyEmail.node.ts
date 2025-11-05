@@ -9,6 +9,7 @@ import {
 
 export class VerifyEmail implements INodeType {
 	description: INodeTypeDescription = {
+		usableAsTool: true,
 		displayName: 'Verify Email',
 		name: 'verifyEmail',
 		icon: 'file:NASA_logo.svg',
@@ -17,13 +18,13 @@ export class VerifyEmail implements INodeType {
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
 		description: 'Verify emails using emailable.com',
 		defaults: {
-			name: 'NASA Pics',
+			name: 'Verify Email',
 		},
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
 		credentials: [
 			{
-				name: 'VerifyEmailApi',
+				name: 'verifyEmailApi',
 				required: true,
 			},
 		],
